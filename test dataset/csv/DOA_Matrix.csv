@@ -1,0 +1,6 @@
+ROLE,APPROVER,EMAIL,MIN_AMT,MAX_AMT,KOSTL
+Analyst,Grace Ncube,grace.ncube@company.com,0,5000,CC100
+Team Lead,Jaya Das,jaya.das@company.com,5001,25000,CC100
+Manager,Chloe Nair,chloe.nair@company.com,25001,100000,CC100
+Director,Hui Kumar,hui.kumar@company.com,100001,500000,CC100
+VP Finance,Zara Lee,zara.lee@company.com,500001,99999999,CC100

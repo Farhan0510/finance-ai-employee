@@ -1,0 +1,65 @@
+                    Finance AP AI Employee
+                (Supervity Orchestrator Agent)
+┌─────────────────────────────────────────────────────────────────────┐
+│                                                                     │
+│                 Coordinates Specialized AI Operators                │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+                    ┌─────────────────────┐
+                    │     Invoice Input   │
+                    │  PostgreSQL/Supabase│
+                    └─────────────────────┘
+                               │
+                               ▼
+┌────────────────────────────────────────────────────────────────────────────┐
+│                    Operator 1 – Invoice Intake                             │
+│ • Validate required fields                                                 │
+│ • Classify invoice                                                         │
+│ • Update intake status                                                     │
+└────────────────────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+┌────────────────────────────────────────────────────────────────────────────┐
+│           Operator 2 – Vendor Validation & Duplicate Detection             │
+│ • Vendor verification                                                      │
+│ • Duplicate invoice detection                                              │
+│ • Risk assessment                                                          │
+└────────────────────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+┌────────────────────────────────────────────────────────────────────────────┐
+│          Operator 3 – PO & Goods Receipt Matching                          │
+│ • Purchase Order validation                                                │
+│ • Goods Receipt validation                                                 │
+│ • Exception detection                                                      │
+└────────────────────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+┌────────────────────────────────────────────────────────────────────────────┐
+│         Operator 4 – Decision & Approval Routing                           │
+│ • Business rules                                                           │
+│ • Approval assignment                                                      │
+│ • Decision generation                                                      │
+└────────────────────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+┌────────────────────────────────────────────────────────────────────────────┐
+│             Operator 5 – AI Finance Reviewer                               │
+│ • Executive summary                                                        │
+│ • Business risk explanation                                                │
+│ • Recommended actions                                                      │
+└────────────────────────────────────────────────────────────────────────────┘
+                               │
+                               ▼
+                   ┌──────────────────────────┐
+                   │    PostgreSQL Database   │
+                   │   Audit Trail & Results  │
+                   └──────────────────────────┘
+                               │
+                               ▼
+                   ┌──────────────────────────┐
+                   │    Finance Reviewer      │
+                   │ Human Decision Support   │
+                   └──────────────────────────┘

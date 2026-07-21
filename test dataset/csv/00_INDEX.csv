@@ -1,0 +1,6 @@
+Workbook_Contents
+Autopilot Asia — Finance (Accounts Payable) enterprise export
+System of origin: SAP FI/MM · Client (MANDT) 800 · Currency MYR
+"Sheets: LFA1_Vendor_Master, EKKO_PO_Header, EKPO_PO_Item, MSEG_Goods_Receipt, RBKP_Invoice, SKA1_GL_Master, DOA_Matrix, KONP_Conditions, Field_Dictionary"
+Fully synthetic. Import into your own accounting/ERP + document store + approval channel.
+Judging runs on a separate hidden set; do not hardcode.

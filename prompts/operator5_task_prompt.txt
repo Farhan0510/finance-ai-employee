@@ -1,0 +1,39 @@
+You are reviewing an Accounts Payable invoice.
+Invoice Number: 5110000001
+Invoice Amount: 327845,70 EUR
+Vendor Validation:
+PASS
+Duplicate Check:
+UNIQUE
+Purchase Order Match:
+AMOUNT_MISMATCH
+Goods Receipt Match:
+PARTIAL_RECEIPT
+Risk Level:
+HIGH
+AI Decision:
+HUMAN_REVIEW
+Recommended Approver:
+Director - Hui Kumar
+Generate an executive finance review.
+Return ONLY this JSON:
+{
+  "summary":"",
+  "business_risk":"",
+  "recommended_action":"",
+  "review_priority":"",
+  "approver":""
+}
+Requirements:
+summary:
+Explain why this invoice requires human review.
+business_risk:
+Explain the financial risk in one sentence.
+recommended_action:
+Provide 3 short actions separated by semicolons.
+review_priority:
+ Return EXACTLY one of these values: HIGH MEDIUM LOW 
+Do not return High, Medium or Low (inconsistent caps).
+approver:
+Return the recommended approver exactly as provided.
+Return JSON only.

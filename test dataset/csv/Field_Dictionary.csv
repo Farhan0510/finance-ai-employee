@@ -1,0 +1,10 @@
+Sheet,Description,Class
+LFA1_Vendor_Master,"Vendor master. LIFNR vendor no, SPERR posting block, ZTERM payment terms, WAERS currency, LAST_BANK_CHG last bank change",master
+EKKO_PO_Header,"PO header. EBELN PO no, BUKRS company code, LIFNR vendor, NETWR net value",transactional
+EKPO_PO_Item,"PO line. EBELP item, MATNR material, MENGE qty, NETPR price, UEBTO/UNTTO tolerance %, KNTTP acct assignment",transactional
+MSEG_Goods_Receipt,"Goods receipts. BWART 101=GR, MENGE received (partial when below PO)",transactional
+RBKP_Invoice,"Incoming invoices (trigger). XBLNR vendor inv no, EBELN PO ref (blank=non-PO), WRBTR amount, SOURCE_CHANNEL, BANK_ON_INV",transactional
+SKA1_GL_Master,GL accounts for non-PO coding. SAKNR GL code,master
+DOA_Matrix,Delegation of authority. MIN_AMT/MAX_AMT bands per role,config
+KONP_Conditions,Pricing/freight condition records. KSCHL PB00/FRC1/ZFRS,config
+SEEDED TRAP TYPES,duplicate across channels · bank-detail change · partial goods receipt · non-PO needing coding · price over tolerance · blocked vendor · wrong currency · missing PO,note
