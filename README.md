@@ -29,7 +29,7 @@ The solution validates invoices against vendor master data, purchase orders and 
 
 ## Architecture
 
-![Architecture](docs/architecture.png)
+
                     Invoice
                         │
                         ▼
@@ -37,8 +37,8 @@ The solution validates invoices against vendor master data, purchase orders and 
                  (Orchestrator)
                         │
      ┌──────────────────┼──────────────────┐
-     ▼                  ▼                  ▼
-Operator 1         Operator 2         Operator 3
+     ▼                  ▼                  ▼ 
+Operator 1         Operator 2         Operator 3 
 Invoice Intake     Vendor Check       PO & GR Match
      │                  │                  │
      └──────────────┬───┴──────────────────┘
@@ -111,10 +111,11 @@ Finance Reviewer
 }
 
 
-
+```
+---
 Future Improvements:
-OCR invoice extraction
-SAP integration
-Email approval workflow
-Real-time notifications
+- OCR invoice extraction
+- SAP integration
+- Email approval workflow
+- Real-time notifications
 Automatic payment scheduling
